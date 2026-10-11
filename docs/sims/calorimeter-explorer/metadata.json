@@ -1,7 +1,7 @@
 {
   "title": "Coffee Cup vs. Bomb Calorimeter Explorer",
   "creator": "Dan McCreary",
-  "subject": "High School Geometry",
+  "subject": "AP Chemistry",
   "description": "Interactive MicroSim for coffee cup vs. bomb calorimeter explorer",
   "date": "2026-10-02",
   "educational": {
@@ -11,7 +11,7 @@
       "11",
       "12"
     ],
-    "subjectArea": "Mathematics",
+    "subjectArea": "Chemistry",
     "topic": "Coffee Cup vs. Bomb Calorimeter Explorer",
     "learningObjectives": [
       "TODO: Add learning objectives"

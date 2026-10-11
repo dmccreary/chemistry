@@ -1,7 +1,7 @@
 {
   "title": "Salt Hydrolysis Decision Flowchart",
   "creator": "Dan McCreary",
-  "subject": "High School Geometry",
+  "subject": "AP Chemistry",
   "description": "Interactive MicroSim for salt hydrolysis decision flowchart",
   "date": "2026-10-02",
   "educational": {
@@ -11,7 +11,7 @@
       "11",
       "12"
     ],
-    "subjectArea": "Mathematics",
+    "subjectArea": "Chemistry",
     "topic": "Salt Hydrolysis Decision Flowchart",
     "learningObjectives": [
       "TODO: Add learning objectives"

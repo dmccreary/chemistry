@@ -1,7 +1,7 @@
 {
   "title": "Q vs K Direction Predictor",
   "creator": "Dan McCreary",
-  "subject": "High School Geometry",
+  "subject": "AP Chemistry",
   "description": "Interactive MicroSim for q vs k direction predictor",
   "date": "2026-10-02",
   "educational": {
@@ -11,7 +11,7 @@
       "11",
       "12"
     ],
-    "subjectArea": "Mathematics",
+    "subjectArea": "Chemistry",
     "topic": "Q vs K Direction Predictor",
     "learningObjectives": [
       "TODO: Add learning objectives"

@@ -1,7 +1,7 @@
 {
   "title": "Born-Haber Cycle for NaCl",
   "creator": "Dan McCreary",
-  "subject": "High School Geometry",
+  "subject": "AP Chemistry",
   "description": "Interactive MicroSim for born-haber cycle for nacl",
   "date": "2026-10-02",
   "educational": {
@@ -11,7 +11,7 @@
       "11",
       "12"
     ],
-    "subjectArea": "Mathematics",
+    "subjectArea": "Chemistry",
     "topic": "Born-Haber Cycle for NaCl",
     "learningObjectives": [
       "TODO: Add learning objectives"

@@ -1,7 +1,7 @@
 ---
 title: The Table Dreamer - Dmitri Mendeleev's Relentless Pattern Hunt
 description: A graphic-novel journey through Dmitri Mendeleev’s climb from Siberian hardships to the daring predictions that forged the periodic law.
-image: /stories/dmitri-mendeleev/cover.png
+image: stories/dmitri-mendeleev/cover.png
 og:image: /stories/dmitri-mendeleev/cover.png
 twitter:image: /stories/dmitri-mendeleev/cover.png
 social:

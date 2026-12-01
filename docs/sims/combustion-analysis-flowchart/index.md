@@ -1,7 +1,7 @@
 ---
 title: Combustion Analysis Flow Chart
 description: Interactive flowchart that steps through combustion analysis, from weighing the sample to the empirical formula, with every calculation worked out for three sets of lab data and a molar mass check for the molecular formula.
-image: /sims/combustion-analysis-flowchart/combustion-analysis-flowchart.png
+image: sims/combustion-analysis-flowchart/combustion-analysis-flowchart.png
 og:image: /sims/combustion-analysis-flowchart/combustion-analysis-flowchart.png
 twitter:image: /sims/combustion-analysis-flowchart/combustion-analysis-flowchart.png
 social:

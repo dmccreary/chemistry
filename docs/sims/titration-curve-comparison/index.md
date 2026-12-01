@@ -1,7 +1,7 @@
 ---
 title: Titration Curve Comparison
 description: Side by side titration curves for a strong acid and a weak acid titrated with sodium hydroxide, calculated from equilibrium expressions, with the equivalence point, buffer region, half-equivalence point, and indicator ranges marked.
-image: /sims/titration-curve-comparison/titration-curve-comparison.png
+image: sims/titration-curve-comparison/titration-curve-comparison.png
 og:image: /sims/titration-curve-comparison/titration-curve-comparison.png
 twitter:image: /sims/titration-curve-comparison/titration-curve-comparison.png
 social:

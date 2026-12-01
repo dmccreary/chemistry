@@ -1,7 +1,7 @@
 ---
 title: Redox Half-Reaction Balancing Walkthrough
 description: Step through the half-reaction method for balancing redox equations in acidic and basic solution, with atom and charge counters that turn green as each requirement is met.
-image: /sims/redox-half-reaction-walkthrough/redox-half-reaction-walkthrough.png
+image: sims/redox-half-reaction-walkthrough/redox-half-reaction-walkthrough.png
 og:image: /sims/redox-half-reaction-walkthrough/redox-half-reaction-walkthrough.png
 twitter:image: /sims/redox-half-reaction-walkthrough/redox-half-reaction-walkthrough.png
 social:

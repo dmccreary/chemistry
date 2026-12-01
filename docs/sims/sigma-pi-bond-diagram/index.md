@@ -1,7 +1,7 @@
 ---
 title: Sigma and Pi Bond Formation Visualization
 description: Interactive comparison of sigma and pi bond orbital overlap. Twist one atom to see that sigma overlap is unchanged while pi overlap disappears, and count the sigma and pi bonds in single, double, and triple bonds.
-image: /sims/sigma-pi-bond-diagram/sigma-pi-bond-diagram.png
+image: sims/sigma-pi-bond-diagram/sigma-pi-bond-diagram.png
 og:image: /sims/sigma-pi-bond-diagram/sigma-pi-bond-diagram.png
 twitter:image: /sims/sigma-pi-bond-diagram/sigma-pi-bond-diagram.png
 social:

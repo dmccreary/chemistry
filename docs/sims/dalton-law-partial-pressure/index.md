@@ -1,7 +1,7 @@
 ---
 title: Dalton's Law Partial Pressure Infographic
 description: Interactive infographic for Dalton's law of partial pressures. Adjust the moles of three gases and the total pressure to see mole fractions, partial pressures, a pie chart, and particle pictures update together.
-image: /sims/dalton-law-partial-pressure/dalton-law-partial-pressure.png
+image: sims/dalton-law-partial-pressure/dalton-law-partial-pressure.png
 og:image: /sims/dalton-law-partial-pressure/dalton-law-partial-pressure.png
 twitter:image: /sims/dalton-law-partial-pressure/dalton-law-partial-pressure.png
 social:

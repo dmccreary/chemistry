@@ -1,7 +1,7 @@
 ---
 title: Hybridization Orbital Mixing Diagram
 description: Interactive diagram of sp, sp2, and sp3 hybridization showing which atomic orbitals mix, the hybrid orbitals that result, the leftover p orbitals, and the geometry and bond angle, with a practice mode for finding the hybridization of a central atom.
-image: /sims/hybridization-diagram/hybridization-diagram.png
+image: sims/hybridization-diagram/hybridization-diagram.png
 og:image: /sims/hybridization-diagram/hybridization-diagram.png
 twitter:image: /sims/hybridization-diagram/hybridization-diagram.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Born-Haber Cycle for NaCl
 description: Interactive p5.js MicroSim for born-haber cycle for nacl.
-image: /sims/born-haber-cycle/born-haber-cycle.png
+image: sims/born-haber-cycle/born-haber-cycle.png
 og:image: /sims/born-haber-cycle/born-haber-cycle.png
 twitter:image: /sims/born-haber-cycle/born-haber-cycle.png
 social:

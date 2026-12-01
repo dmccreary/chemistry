@@ -1,7 +1,7 @@
 ---
 title: Phase Diagram Infographic
 description: Interactive phase diagrams of water and carbon dioxide with labeled solid, liquid, gas, and supercritical regions, triple and critical points, and a movable probe that reports the phase at any temperature and pressure.
-image: /sims/phase-diagram-infographic/phase-diagram-infographic.png
+image: sims/phase-diagram-infographic/phase-diagram-infographic.png
 og:image: /sims/phase-diagram-infographic/phase-diagram-infographic.png
 twitter:image: /sims/phase-diagram-infographic/phase-diagram-infographic.png
 social:

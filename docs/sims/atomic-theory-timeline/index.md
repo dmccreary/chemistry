@@ -1,8 +1,10 @@
 ---
 title: Atomic Theory Timeline
 description: Interactive vis-timeline showing the evolution of atomic theory from Democritus (~400 BCE) to the quantum mechanical model (1926).
-image: /chemistry/sims/atomic-theory-timeline/atomic-theory-timeline.png
-og:image: /chemistry/sims/atomic-theory-timeline/atomic-theory-timeline.png
+image: sims/atomic-theory-timeline/atomic-theory-timeline.png
+og:image: sims/atomic-theory-timeline/atomic-theory-timeline.png
+social:
+  cards: false
 ---
 # Atomic Theory Timeline
 

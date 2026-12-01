@@ -1,7 +1,7 @@
 ---
 title: Reaction Energy Diagram
 description: Interactive reaction coordinate diagram showing reactants, products, the transition state, forward and reverse activation energy, and the enthalpy change for exothermic and endothermic reactions, with a click-to-identify quiz.
-image: /sims/reaction-energy-diagram/reaction-energy-diagram.png
+image: sims/reaction-energy-diagram/reaction-energy-diagram.png
 og:image: /sims/reaction-energy-diagram/reaction-energy-diagram.png
 twitter:image: /sims/reaction-energy-diagram/reaction-energy-diagram.png
 social:

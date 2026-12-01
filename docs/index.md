@@ -1,9 +1,11 @@
 ---
 title: AP Chemistry
 description: An interactive intelligent textbook for AP Chemistry designed for college credit, featuring MicroSims, learning graphs, and mhchem-rendered equations.
-image: /img/cover.png
+image: img/cover.png
 og:image: /img/cover.png
 twitter:image: /img/cover.png
+social:
+  cards: false
 hide:
   - toc
 ---

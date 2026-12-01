@@ -1,7 +1,7 @@
 ---
 title: Electromagnetic Spectrum Infographic
 description: Interactive electromagnetic spectrum with matching wavelength, frequency, and photon energy scales. Move the marker from radio waves to gamma rays to see each region, how it interacts with matter, and the values calculated from c = λf and E = hf.
-image: /sims/em-spectrum-infographic/em-spectrum-infographic.png
+image: sims/em-spectrum-infographic/em-spectrum-infographic.png
 og:image: /sims/em-spectrum-infographic/em-spectrum-infographic.png
 twitter:image: /sims/em-spectrum-infographic/em-spectrum-infographic.png
 social:

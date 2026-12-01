@@ -1,7 +1,7 @@
 ---
 title: Salt Hydrolysis Decision Flowchart
 description: Interactive Mermaid MicroSim for salt hydrolysis decision flowchart.
-image: /sims/salt-hydrolysis-flowchart/salt-hydrolysis-flowchart.png
+image: sims/salt-hydrolysis-flowchart/salt-hydrolysis-flowchart.png
 og:image: /sims/salt-hydrolysis-flowchart/salt-hydrolysis-flowchart.png
 twitter:image: /sims/salt-hydrolysis-flowchart/salt-hydrolysis-flowchart.png
 social:

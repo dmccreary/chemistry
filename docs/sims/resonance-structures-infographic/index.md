@@ -1,7 +1,7 @@
 ---
 title: Resonance Structures Comparison Infographic
 description: Interactive comparison of the resonance structures of ozone, the nitrate ion, benzene, and the cyanate ion beside their resonance hybrid, with formal charge and bond order calculations revealed by pointing at atoms and bonds.
-image: /sims/resonance-structures-infographic/resonance-structures-infographic.png
+image: sims/resonance-structures-infographic/resonance-structures-infographic.png
 og:image: /sims/resonance-structures-infographic/resonance-structures-infographic.png
 twitter:image: /sims/resonance-structures-infographic/resonance-structures-infographic.png
 social:

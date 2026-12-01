@@ -1,7 +1,7 @@
 ---
 title: Back Titration Step-by-Step Diagram
 description: Step through a back titration of an antacid tablet, from adding a known excess of acid to titrating what is left over, with the subtraction calculation worked out and a slider to change the endpoint volume.
-image: /sims/back-titration-diagram/back-titration-diagram.png
+image: sims/back-titration-diagram/back-titration-diagram.png
 og:image: /sims/back-titration-diagram/back-titration-diagram.png
 twitter:image: /sims/back-titration-diagram/back-titration-diagram.png
 social:

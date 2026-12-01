@@ -1,7 +1,7 @@
 ---
 title: Coffee Cup vs. Bomb Calorimeter Explorer
 description: Interactive p5.js MicroSim for coffee cup vs. bomb calorimeter explorer.
-image: /sims/calorimeter-explorer/calorimeter-explorer.png
+image: sims/calorimeter-explorer/calorimeter-explorer.png
 og:image: /sims/calorimeter-explorer/calorimeter-explorer.png
 twitter:image: /sims/calorimeter-explorer/calorimeter-explorer.png
 social:

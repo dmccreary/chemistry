@@ -1,7 +1,7 @@
 ---
 title: Heterogeneous Catalysis Surface Adsorption
 description: Step through adsorption, surface reaction, and desorption for ammonia synthesis on an iron surface, and see how cutting a catalyst into smaller pieces multiplies its active sites.
-image: /sims/heterogeneous-catalysis-surface/heterogeneous-catalysis-surface.png
+image: sims/heterogeneous-catalysis-surface/heterogeneous-catalysis-surface.png
 og:image: /sims/heterogeneous-catalysis-surface/heterogeneous-catalysis-surface.png
 twitter:image: /sims/heterogeneous-catalysis-surface/heterogeneous-catalysis-surface.png
 social:

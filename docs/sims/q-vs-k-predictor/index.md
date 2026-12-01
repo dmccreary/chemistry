@@ -1,7 +1,7 @@
 ---
 title: Q vs K Direction Predictor
 description: Interactive p5.js MicroSim for q vs k direction predictor.
-image: /sims/q-vs-k-predictor/q-vs-k-predictor.png
+image: sims/q-vs-k-predictor/q-vs-k-predictor.png
 og:image: /sims/q-vs-k-predictor/q-vs-k-predictor.png
 twitter:image: /sims/q-vs-k-predictor/q-vs-k-predictor.png
 social:

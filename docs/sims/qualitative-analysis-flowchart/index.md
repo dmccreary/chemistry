@@ -1,7 +1,7 @@
 ---
 title: Qualitative Analysis Flowchart
 description: Interactive flowchart of the classical cation separation scheme. Step through the four reagents that sort cations into five groups, or pick a cation and trace where it precipitates and why.
-image: /sims/qualitative-analysis-flowchart/qualitative-analysis-flowchart.png
+image: sims/qualitative-analysis-flowchart/qualitative-analysis-flowchart.png
 og:image: /sims/qualitative-analysis-flowchart/qualitative-analysis-flowchart.png
 twitter:image: /sims/qualitative-analysis-flowchart/qualitative-analysis-flowchart.png
 social:

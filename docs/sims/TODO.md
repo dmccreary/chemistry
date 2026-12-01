@@ -36,3 +36,28 @@ After fixing, recapture with:
 - **Symptom:** `vsepr-geometry-builder.png` shows only faint grey UI chrome, no simulation content
 - **Suspect:** 3D WEBGL rendering not initializing, or geometry not drawn in initial state
 - **File:** `docs/sims/vsepr-geometry-builder/vsepr-geometry-builder.js`
+
+## Missing Social-Preview Images (found during Zensical migration, 2026-12-01)
+
+The following pages have `image:` frontmatter pointing at a PNG that does not
+exist on disk. Not fabricated here — each needs a real screenshot captured
+once the sim is built (or, for the MicroSims index, a real site screenshot).
+`og:image`/`twitter:image` tags will render but 404 until the file is added.
+
+- `docs/sims/index.md` -> `sims/index-screen-image.png` (site-wide MicroSims
+  index screenshot, never captured)
+- `docs/sims/salt-hydrolysis-flowchart/index.md` -> stub sim, `quality_score: 0`,
+  no `.js`/`.png` yet
+- `docs/sims/delta-g-sign-combinations/index.md` -> stub sim, `quality_score: 0`,
+  no `.js`/`.png` yet
+- `docs/sims/born-haber-cycle/index.md` -> stub sim, `quality_score: 0`,
+  no `.js`/`.png` yet
+- `docs/sims/q-vs-k-predictor/index.md` -> stub sim, `quality_score: 0`,
+  no `.js`/`.png` yet
+- `docs/sims/calorimeter-explorer/index.md` -> stub sim, `quality_score: 0`,
+  no `.js`/`.png` yet
+
+These 5 stub sims (plus `heterogeneous-catalysis-surface`, which does have a
+real `.js`/`.png`) existed on disk but were missing from `mkdocs.yml`'s
+`nav:` entirely before this migration — added to nav as part of the fix,
+since the pages are real content, not placeholders.

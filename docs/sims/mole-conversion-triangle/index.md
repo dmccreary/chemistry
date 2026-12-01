@@ -1,7 +1,7 @@
 ---
 title: Mole Concept Conversion Triangle
 description: Interactive mole conversion triangle that converts between mass, moles, and number of particles for a chosen substance and shows the step-by-step worked solution using molar mass and Avogadro's number.
-image: /sims/mole-conversion-triangle/mole-conversion-triangle.png
+image: sims/mole-conversion-triangle/mole-conversion-triangle.png
 og:image: /sims/mole-conversion-triangle/mole-conversion-triangle.png
 twitter:image: /sims/mole-conversion-triangle/mole-conversion-triangle.png
 social:

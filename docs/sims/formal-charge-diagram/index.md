@@ -1,7 +1,7 @@
 ---
 title: Formal Charge Calculator Infographic
 description: Interactive formal charge calculator. Select any atom in a Lewis structure to see its valence, nonbonding, and bonding electrons highlighted and substituted into FC = V − N − B/2, then check that the formal charges add up to the charge on the species.
-image: /sims/formal-charge-diagram/formal-charge-diagram.png
+image: sims/formal-charge-diagram/formal-charge-diagram.png
 og:image: /sims/formal-charge-diagram/formal-charge-diagram.png
 twitter:image: /sims/formal-charge-diagram/formal-charge-diagram.png
 social:

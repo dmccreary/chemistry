@@ -1,7 +1,7 @@
 ---
 title: ΔH and ΔS Sign Combinations Infographic
 description: Interactive p5.js MicroSim for δh and δs sign combinations infographic.
-image: /sims/delta-g-sign-combinations/delta-g-sign-combinations.png
+image: sims/delta-g-sign-combinations/delta-g-sign-combinations.png
 og:image: /sims/delta-g-sign-combinations/delta-g-sign-combinations.png
 twitter:image: /sims/delta-g-sign-combinations/delta-g-sign-combinations.png
 social:

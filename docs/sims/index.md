@@ -1,8 +1,10 @@
 ---
 title: List of MicroSims for AP Chemistry
 description: A list of all the MicroSims used in the AP Chemistry course
-image: /sims/index-screen-image.png
+image: sims/index-screen-image.png
 og:image: /sims/index-screen-image.png
+social:
+    cards: false
 hide:
     - toc
 ---

@@ -1,7 +1,7 @@
 ---
 title: Atomic Structure Diagram
 description: Interactive MicroSim showing protons, neutrons, and electron shells for elements Z=1–18. Adjust the atomic number slider to explore how subatomic particles define each element.
-image: /sims/atomic-structure-diagram/atomic-structure-diagram.png
+image: sims/atomic-structure-diagram/atomic-structure-diagram.png
 og:image: /sims/atomic-structure-diagram/atomic-structure-diagram.png
 twitter:image: /sims/atomic-structure-diagram/atomic-structure-diagram.png
 social:

@@ -2,6 +2,7 @@
 
 [![MkDocs](https://img.shields.io/badge/Made%20with-MkDocs-526CFE?logo=materialformkdocs)](https://www.mkdocs.org/)
 [![Material for MkDocs](https://img.shields.io/badge/Material%20for%20MkDocs-526CFE?logo=materialformkdocs)](https://squidfunk.github.io/mkdocs-material/)
+[![Zensical](https://img.shields.io/badge/Also%20builds%20with-Zensical-1a1a2e)](https://zensical.org)
 [![GitHub Pages](https://img.shields.io/badge/View%20on-GitHub%20Pages-blue?logo=github)](https://dmccreary.github.io/chemistry/)
 [![GitHub](https://img.shields.io/badge/GitHub-dmccreary%2Fchemistry-blue?logo=github)](https://github.com/dmccreary/chemistry)
 [![Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-DA7857?logo=anthropic)](https://claude.ai/code)
@@ -16,7 +17,7 @@ Visit the interactive textbook at: [https://dmccreary.github.io/chemistry/](http
 
 ## Overview
 
-This is an interactive, AI-assisted intelligent textbook for AP Chemistry, designed for high school juniors and seniors seeking college credit. Built with MkDocs Material, it covers 500 concepts across 18 chapters aligned to the AP Chemistry Course and Exam Description (CED). The textbook features a fun cat mascot named Catalyst who guides students with encouragement, tips, and key insights throughout every chapter.
+This is an interactive, AI-assisted intelligent textbook for AP Chemistry, designed for high school juniors and seniors seeking college credit. Built with MkDocs Material (it also builds with Zensical, the Rust-based successor to MkDocs from the same team), it covers 500 concepts across 18 chapters aligned to the AP Chemistry Course and Exam Description (CED). The textbook features a fun cat mascot named Catalyst who guides students with encouragement, tips, and key insights throughout every chapter.
 
 What sets this textbook apart is its deep integration of interactive MicroSims — browser-based simulations powered by p5.js and other JavaScript libraries — that let students manipulate real chemistry variables and immediately see results. Complex topics like equilibrium, thermodynamics, and electrochemistry become tangible through hands-on exploration rather than passive reading. All simulations run entirely in the browser with no software installation required, ensuring every student worldwide can participate regardless of economic circumstance.
 
@@ -60,7 +61,8 @@ cd chemistry
 ### Install Dependencies
 
 ```bash
-pip install mkdocs mkdocs-material
+pip install mkdocs mkdocs-material   # the established builder
+pip install zensical                 # the new one
 ```
 
 ### Build and Serve Locally
@@ -69,6 +71,7 @@ Serve locally with live reload:
 
 ```bash
 mkdocs serve
+# or: zensical serve
 ```
 
 Open your browser to `http://127.0.0.1:8000/chemistry/`
@@ -77,13 +80,14 @@ Build the static site:
 
 ```bash
 mkdocs build
+# or: zensical build -s
 ```
 
-### Deploy to GitHub Pages
+### Deployment
 
-```bash
-mkdocs gh-deploy
-```
+Every push to `main` builds and deploys automatically via
+[`.github/workflows/docs.yml`](.github/workflows/docs.yml) (GitHub Actions →
+GitHub Pages). There is no manual deploy step.
 
 ### Using the Textbook
 
@@ -182,6 +186,7 @@ This project is built on excellent open source tools:
 
 - **[MkDocs](https://www.mkdocs.org/)** — Static site generator optimized for project documentation
 - **[Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)** — Beautiful, responsive documentation theme
+- **[Zensical](https://zensical.org)** — the Rust-based successor to MkDocs, built by the Material for MkDocs team, which this project also builds with
 - **[p5.js](https://p5js.org/)** — Creative coding library from NYU ITP, powering all MicroSims
 - **[MathJax](https://www.mathjax.org/)** — Beautiful math rendering in any browser
 - **[mhchem](https://mhchem.github.io/MathJax-mhchem/)** — Chemical equation typesetting for MathJax
